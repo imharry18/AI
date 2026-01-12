@@ -1,0 +1,49 @@
+# 🚀 Complete Roadmap to Master AI, ML, DL, LLMs, Agentic AI, RAG & Modern AI Engineering
+
+<div align="center">
+
+![AI](https://img.shields.io/badge/AI-Engineering-blue?style=for-the-badge)
+![ML](https://img.shields.io/badge/Machine-Learning-green?style=for-the-badge)
+![DL](https://img.shields.io/badge/Deep-Learning-red?style=for-the-badge)
+![LLMs](https://img.shields.io/badge/LLMs-Transformers-purple?style=for-the-badge)
+
+### 🎯 Designed for Harry
+
+**B.Tech (Computer Science and Electronics)**  
+Aspiring **AI Engineer • LLM Engineer • Startup Founder**
+
+</div>
+
+---
+
+# 📌 Goals
+
+This roadmap is designed for:
+
+- 🎓 3rd Year B.Tech Student
+- 💻 MERN + React Learner
+- 🧠 Java + DSA Background
+- 🚀 FAANG-Level Preparation
+- 🤖 AI Product Builder
+- 🏗️ Startup-Oriented Learning
+
+---
+
+# 🧠 What You’ll Master
+
+✅ Machine Learning  
+✅ Deep Learning  
+✅ Transformers & LLMs  
+✅ GPTs & Llama Models  
+✅ RAG Systems  
+✅ Agentic AI  
+✅ MCP (Model Context Protocol)  
+✅ AI Deployment & MLOps  
+✅ Production-Level AI Systems  
+
+---
+
+# 🛣️ Complete Learning Roadmap
+
+---
+
