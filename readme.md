@@ -47,3 +47,28 @@ This roadmap is designed for:
 
 ---
 
+# 🔰 PHASE 0 — Prerequisites (2–4 Weeks)
+
+# 🐍 Python for AI
+
+## Learn
+- Variables & Data Types
+- Functions
+- OOP
+- File Handling
+- APIs
+- Virtual Environments
+- Pip
+- Async Basics
+- List Comprehension
+
+## 📚 Best Resources
+- CodeWithHarry Python
+- Python for Everybody
+- CampusX Python Playlist
+
+## 💻 Practice
+- LeetCode Easy Problems in Python
+- Small Automation Scripts
+
+---
