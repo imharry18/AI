@@ -72,3 +72,40 @@ This roadmap is designed for:
 - Small Automation Scripts
 
 ---
+
+# 📐 Mathematics for AI
+
+## Topics
+
+### 🔹 Linear Algebra
+- Vectors
+- Matrices
+- Dot Product
+- Eigenvalues
+- SVD
+
+### 🔹 Calculus
+- Derivatives
+- Partial Derivatives
+- Chain Rule
+- Gradient Descent
+
+### 🔹 Probability & Statistics
+- Mean & Variance
+- Bayes Theorem
+- Distributions
+- Hypothesis Testing
+- Conditional Probability
+
+### 🔹 Optimization
+- Cost Functions
+- Loss Functions
+- Gradient Descent
+
+## 📚 Resources
+- 3Blue1Brown
+- Khan Academy
+- StatQuest
+- CampusX Math for ML
+
+---
