@@ -109,3 +109,60 @@ This roadmap is designed for:
 - CampusX Math for ML
 
 ---
+
+# 🤖 PHASE 1 — Machine Learning Core (2–3 Months)
+
+# 📌 Learn Core ML
+
+## Topics
+- Supervised Learning
+- Unsupervised Learning
+- Regression
+- Classification
+- Clustering
+- Decision Trees
+- Random Forest
+- XGBoost
+- SVM
+- Feature Engineering
+- Cross Validation
+- Overfitting
+- Metrics
+
+---
+
+# 🛠 Libraries
+
+```python
+NumPy
+Pandas
+Matplotlib
+Scikit-learn
+```
+
+---
+
+# 📚 Best Courses
+
+## ⭐ BEST OPTION
+- CampusX Machine Learning Playlist
+
+## Alternative
+- Andrew Ng ML Specialization
+
+## 📖 Books
+- Hands-On ML with Scikit-Learn
+
+---
+
+# 🚀 Projects
+
+- 🏠 House Price Prediction
+- 🎓 Student Performance Predictor
+- 📧 Spam Classifier
+- 📰 Fake News Detector
+- 📈 Customer Churn Prediction
+- 🎬 Recommendation System
+
+---
+
