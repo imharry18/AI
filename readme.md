@@ -166,3 +166,71 @@ Scikit-learn
 
 ---
 
+# 🧠 PHASE 2 — Deep Learning (2–3 Months)
+
+# 📌 Learn
+
+## Fundamentals
+- Perceptron
+- Neural Networks
+- Activation Functions
+- Backpropagation
+- Optimizers
+- Loss Functions
+- Regularization
+- Batch Normalization
+
+---
+
+# 🖼 CNN
+- Image Classification
+- Object Detection Basics
+
+---
+
+# 🔄 RNN / LSTM
+- Sequence Modeling
+- NLP Basics
+
+---
+
+# ⚡ Transformers Intro
+- Attention Mechanism
+- Self-Attention
+
+---
+
+# 🔥 Frameworks
+
+```python
+PyTorch
+TensorFlow
+```
+
+✅ Start with **PyTorch**
+
+---
+
+# 📚 Best Resources
+
+## ⭐ BEST
+- CampusX Deep Learning Playlist
+
+## Important
+- PyTorch Official Tutorials
+- StatQuest DL
+- 3Blue1Brown Neural Networks
+
+---
+
+# 🚀 Projects
+
+- ✍️ Handwritten Digit Recognizer
+- 😄 Emotion Detection
+- 😷 Face Mask Detection
+- 🖼 Image Classifier
+- 💬 Chatbot
+- 😊 Sentiment Analyzer
+
+---
+
