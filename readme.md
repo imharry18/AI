@@ -234,3 +234,83 @@ TensorFlow
 
 ---
 
+# 🧠 PHASE 3 — NLP + Transformers + LLM Foundations (2 Months)
+
+# 📌 Learn NLP
+
+## Topics
+- Tokenization
+- Embeddings
+- Word2Vec
+- TF-IDF
+- Attention
+- Positional Encoding
+- Transformers
+- Encoder/Decoder
+- BERT
+- GPT
+- Fine-Tuning
+
+---
+
+# 🔥 MASTER TRANSFORMERS
+
+## Topics
+- Self-Attention
+- Multi-Head Attention
+- KV Cache
+- Context Window
+- Prompt Engineering
+- LoRA
+- QLoRA
+- Quantization
+- RLHF Basics
+
+---
+
+# 📚 Best Resources
+
+## ⭐ MOST IMPORTANT
+- Hugging Face Course
+
+## 🧠 Best Theory
+- Stanford CS224N
+
+## 🎥 Videos
+- Andrej Karpathy
+- Sebastian Raschka
+
+---
+
+# 📄 Must Read Papers
+
+- Attention Is All You Need
+- GPT Papers
+- Llama Papers
+
+---
+
+# 🤗 Hugging Face Ecosystem
+
+```python
+transformers
+datasets
+tokenizers
+peft
+accelerate
+trl
+```
+
+---
+
+# 🚀 Projects
+
+- 📄 PDF Chatbot
+- 👨‍🏫 AI Tutor
+- 📑 Resume Analyzer
+- 💻 Code Assistant
+- 🔬 Research Assistant
+- 🎤 Voice Assistant
+
+---
+
