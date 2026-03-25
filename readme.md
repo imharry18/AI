@@ -314,3 +314,50 @@ trl
 
 ---
 
+# 🧠 PHASE 4 — RAG + Vector Databases + AI Apps (1–2 Months)
+
+# 📌 Learn RAG
+
+## Topics
+- Embeddings
+- Chunking
+- Retrieval
+- Semantic Search
+- Hybrid Search
+- Reranking
+- Context Injection
+- Hallucination Reduction
+- RAG Fusion
+- Graph RAG
+- Multi-Query Retrieval
+
+---
+
+# 🗂 Vector Databases
+
+- Pinecone
+- ChromaDB
+- FAISS
+- Weaviate
+
+---
+
+# 🛠 Frameworks
+
+- LangChain
+- LlamaIndex
+- Haystack
+
+---
+
+# 🚀 Projects
+
+- 📚 Research Paper Chatbot
+- 🏢 Company Document Assistant
+- ⚖️ Legal RAG System
+- 🎥 YouTube Video Chatbot
+- 📄 Multi-PDF Chatbot
+- 🩺 Medical AI Assistant
+
+---
+
