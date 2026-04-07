@@ -361,3 +361,55 @@ trl
 
 ---
 
+# 🤖 PHASE 5 — Agentic AI + AI Workflows (2 Months)
+
+# 📌 Learn Agentic AI
+
+## Concepts
+- AI Agents
+- Tool Calling
+- Function Calling
+- Planning
+- Reflection
+- Multi-Agent Systems
+- Autonomous Workflows
+- Memory Systems
+- Reasoning Loops
+- ReAct Framework
+
+---
+
+# ⚙️ Frameworks
+
+- LangGraph
+- CrewAI
+- AutoGen
+- OpenAI Agents SDK
+- PydanticAI
+
+---
+
+# 🔌 Learn MCP (Model Context Protocol)
+
+## Learn
+- MCP Servers
+- MCP Clients
+- Tool Integrations
+- File System Tools
+- GitHub MCP
+- Browser MCP
+- Database MCP
+
+---
+
+# 🚀 Projects
+
+- 👨‍💻 AI Coding Agent
+- 🔬 AI Research Agent
+- 🏢 Multi-Agent Startup Assistant
+- ✈️ AI Travel Planner
+- ⚙️ AI Automation Assistant
+- 📧 AI Email Workflow System
+
+---
+
