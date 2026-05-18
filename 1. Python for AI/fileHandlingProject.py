@@ -19,10 +19,25 @@ while(True):
 
             print("Note added successfully")
     elif(choice=="2"):
-        print("Enter the file name: ")
-        fileName = input()
-        with open(fileName+".txt", "r") as file:
-            print(file.read())
+        import os
+        files = [f for f in os.listdir('.') if f.endswith('.txt')]
+        
+        if not files:
+            print("No notes found.")
+        else:
+            print("Available notes:")
+            for f in files:
+                print(f"- {f[:-4]}") # Show the name without the .txt extension
+            
+            print("Enter the file name to view: ")
+            fileName = input()
+            try:
+                with open(fileName+".txt", "r") as file:
+                    print("\n--- Note Content ---")
+                    print(file.read())
+                    print("--------------------\n")
+            except FileNotFoundError:
+                print("Error: File not found.\n")
 
     elif(choice=="3"):
         print("Enter the file name: ")
